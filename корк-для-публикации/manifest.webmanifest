@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "Көрк — бьюти-помощник",
+  "short_name": "Көрк",
+  "description": "Помощник по выбору косметики, ухода и товаров красоты со всего мира.",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fbf6f8",
+  "theme_color": "#fbf6f8",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
